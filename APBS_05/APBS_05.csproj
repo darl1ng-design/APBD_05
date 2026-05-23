@@ -24,7 +24,6 @@
       <Folder Include="Controllers\" />
       <Folder Include="Data\" />
       <Folder Include="DTO\" />
-      <Folder Include="Entities\" />
       <Folder Include="Services\" />
     </ItemGroup>
 
